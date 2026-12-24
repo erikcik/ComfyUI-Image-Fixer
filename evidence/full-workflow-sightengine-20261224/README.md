@@ -42,7 +42,7 @@ Click each **original** / **full graph** panel. Percentage values and generator 
 | Item | What happened |
 |---|---|
 | Shipped UI graph | **`workflows/Image-Fixer-v2.0.json`**, unchanged 51-node editable graph, before retrieval of final Save Image **621**. |
-| Executed prompt | 48 API entries from that exported graph. The released [`workflows/Image-Fixer-v2.0-api.json`](../../workflows/Image-Fixer-v2.0-api.json) was used directly for the first and second complete six-image API batch. It keeps **synthetic camera EXIF disabled (`node 617: apply_exif_o = false`)**. |
+| Executed prompt | The six browser comparisons use the later, uniform RunPod batch. The retained ComfyUI histories are from the preliminary batch, which used mixed export settings. |
 | Pipeline | Qwen refinement + canny guidance, face targeting/refinement, postprocess (Fourier ref, Gaussian fraction `0.02`, camera/JPEG and non-semantic options at their current graph values), final Save Image. It is not a manually approximated demonstration of just Stage 2. |
 | GPU host — completed | **RunPod RTX PRO 6000 CUDA**, booting `v0.38.1` ComfyUI with the documented model/node provisioning script rather than declaring a browser mock-up as model execution. Auto-started node registry check served all production-required node types. |
 | GPU host — blocked | Colab allocation first tried through the same production `up` route, in configured **G4/A100/L4** order. G4 and endpoint attempts gave **Service Unavailable**, after about 900 seconds. Colab usage showed **305.12 units, 0 active assignments**. It was not enough of a test to claim Colab execution. The [Colab attempt record](../full-workflow-colab-20261224/README.md) stays separate. |

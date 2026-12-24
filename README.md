@@ -9,6 +9,8 @@ I built and use this as **Image-Fixer v2.0 in Upfit**. This repository extracts 
 
 **Complete graph executed, not just postprocess:** in the macro example, the actual whole-graph final JPEG went **95% → 82% in SightEngine's browser demo**, still **“Likely AI-generated” on both**. Six complete-workflow pairs averaged **94.2% → 93.2%**; three scores decreased, three increased, **0/6 main verdicts changed**. The earlier postprocess-only mean was **94.2% → 94.2%**. These are different measured pipelines.
 
+**Original SightEngine captures:** [Before at 95%](evidence/full-workflow-sightengine-20261224/screenshots/01-macro-before.png) · [After at 82%](evidence/full-workflow-sightengine-20261224/screenshots/02-macro-after-full-workflow.png)
+
 [Open the raw workflow](#get-the-workflow) · [Setup + models](INSTALL.md) · **[Full graph: original browser screenshots + images](evidence/full-workflow-sightengine-20261224/README.md)**
 
 This is an editable refinement/finishing pipeline, **not a guaranteed AI-detector bypass**. Use only images you have rights to use.
