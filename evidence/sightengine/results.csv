@@ -1,0 +1,7 @@
+id,subject,ai_probability_before,ai_probability_after,verdict_before,verdict_after,flipped
+subj_00,aurora dome,0.89,0.95,Likely AI-generated,Likely AI-generated,False
+subj_01,Carpathian night train,0.97,0.96,Likely AI-generated,Likely AI-generated,False
+subj_02,macro iris,0.95,0.91,Likely AI-generated,Likely AI-generated,False
+subj_03,Milky Way salt flat,0.95,0.91,Likely AI-generated,Likely AI-generated,False
+subj_04,Seoul neon alley,0.96,0.98,Likely AI-generated,Likely AI-generated,False
+subj_05,fjord fisherman,0.93,0.94,Likely AI-generated,Likely AI-generated,False

@@ -1,0 +1,24 @@
+{
+  "required_critical": [
+    "BboxDetectorCombined_v2",
+    "CLIPLoaderGGUF",
+    "Image-Fixer-AdaptiveDenoise",
+    "Image-Fixer-CameraOptions",
+    "Image-Fixer-NSOptions",
+    "Image-Fixer-Postprocess",
+    "ImageResizeKJv2",
+    "ImpactSimpleDetectorSEGS",
+    "InpaintCropImproved",
+    "MediaPipe-FaceMeshPreprocessor",
+    "MediaPipeFaceMeshToSEGS",
+    "ModelPatchLoader",
+    "Power Lora Loader (rgthree)",
+    "QwenImageDiffsynthControlnet",
+    "SAMLoader",
+    "SEGSDetailerModelSwap",
+    "SEGSPaste",
+    "UltralyticsDetectorProvider",
+    "UnetLoaderGGUF"
+  ],
+  "note": "Query /object_info on the running server; exact RES4LYF sampler/scheduler is additionally required by the API graph."
+}

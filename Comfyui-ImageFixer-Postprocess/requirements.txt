@@ -1,0 +1,11 @@
+scikit-image
+pyqt5
+pillow
+numpy
+matplotlib
+piexif
+opencv-python
+torch
+torchvision
+scipy
+lpips
