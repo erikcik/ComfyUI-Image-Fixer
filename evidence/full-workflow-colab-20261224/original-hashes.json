@@ -1,0 +1,32 @@
+{
+  "aurora-dome-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "90c46b31069819376e453f2c3ed0f348d48dbbe0419129ccd3f393cd14a8235f"
+  },
+  "carpathian-train-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "a20eeb2edecfd83e6805bec98b9797707a11e91380055282c60df94ee510679d"
+  },
+  "fisherman-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "3b9d4a3a4886d2c613529d165d07b57f694700c00d1fb4e82aacfabd54c4d520"
+  },
+  "macro-iris-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "61ce4f2e2530393c41b1d90698de9dad24520b3d3045553f18fdad1a00d7a123"
+  },
+  "milky-way-saltflat-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "2127fbf112e2160ea2a7e496cfb04b38612af5aa3f1522fa28c051d73670f274"
+  },
+  "seoul-alley-original.jpg": {
+    "width": 1248,
+    "height": 832,
+    "sha256": "3091ed4464f45b9e0da82c8f72cdd3e4e381e579fe8ef0091752e84e9fb528ff"
+  }
+}
